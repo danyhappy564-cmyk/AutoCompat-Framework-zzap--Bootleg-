@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="README.md"><img alt="한국어 (현재 문서)" src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-%ED%98%84%EC%9E%AC%20%EB%AC%B8%EC%84%9C-1f6feb?style=for-the-badge"></a>
+  <a href="README.en.md"><img alt="English" src="https://img.shields.io/badge/English-Read%20in%20English-6e7681?style=for-the-badge"></a>
+</p>
+
 # AutoCompat Framework — SPT 4.1 포팅 (zzap--Bootleg-)
 
 ### ⚠️ IMPORTANT NOTICE / DISCLAIMER
@@ -17,8 +22,7 @@
 
 ## 변경 이력
 
-- 2026-10-13 04:36 — README 맨 위 원작자 표기를 한 줄씩 나눠 보기 쉽게 정리 (내용 변화 없음)
-- 2026-10-12 21:55 — SPT 4.1 서버(C#)용으로 처음 포팅. 원작은 3.11 TypeScript 모드라 4.1에서 못 돌아서, 같은 계산을 C#으로 다시 썼습니다. 4.1에서 바뀐 바닐라 아이템 29개가 "모드 아이템"으로 잘못 분류되지 않게 바닐라 ID 목록(`data/vanillaItems.json`)도 4.1.6 기준으로 새로 뽑았고, 4.1에서 새로 생긴 파편 탄(`shrapnel_vog30`)을 기본 블랙리스트에 추가했습니다.
+전체 변경 이력 2개는 [`changelog/`](changelog/) 폴더에 10개씩 나눠 있습니다 (번호가 클수록 최신, 최신 파일: [`CHANGELOG-001.md`](changelog/CHANGELOG-001.md)). 릴리즈별 요약은 [Releases](../../releases).
 
 ## 이 모드가 하는 일
 
