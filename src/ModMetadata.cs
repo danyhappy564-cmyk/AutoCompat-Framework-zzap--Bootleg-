@@ -15,9 +15,9 @@ public record ModMetadata : IModMetadata
     public string ModGuid { get; init; } = ModGuidValue;
     public string Name { get; init; } = "AutoCompat Framework";
     public string Author { get; init; } = "Solid-Rhoads";
-    public List<string>? Contributors { get; init; } = ["R_F (SPT 4.1 port)"];
-    public SemVerVersion Version { get; init; } = new("1.3.2");
-    public SemVerRange SptVersion { get; init; } = new("~4.1.0");
+    public List<string>? Contributors { get; init; } = ["R_F (port)"];
+    public SemVerVersion Version { get; init; } = new("2.0.0");
+    public SemVerRange SptVersion { get; init; } = new("~5.0.0");
     public bool HasPrepatcher { get; init; } = false;
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemVerRange>? ModDependencies { get; init; }
