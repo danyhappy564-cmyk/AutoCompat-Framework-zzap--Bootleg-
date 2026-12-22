@@ -26,6 +26,8 @@ The full changelog (3 entries) is in the [`changelog/`](changelog/) folder, 10 p
 
 Current baseline: **SPT 5.0**. Server only.
 
+The source of the previous SPT 4.1 version is on the [`4.1` branch](https://github.com/danyhappy564-cmyk/AutoCompat-Framework-zzap--Bootleg-/tree/refs/heads/4.1).
+
 ## What this mod does
 
 Using several weapon, attachment, and ammunition mods can lead to situations where a scope or round from mod B will not fit a weapon from mod A.

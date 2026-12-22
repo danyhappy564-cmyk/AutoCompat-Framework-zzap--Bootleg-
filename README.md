@@ -26,6 +26,8 @@
 
 현재 기준 **SPT 5.0**. 서버 전용입니다.
 
+SPT 4.1용 이전 판 소스는 [`4.1` 브랜치](https://github.com/danyhappy564-cmyk/AutoCompat-Framework-zzap--Bootleg-/tree/refs/heads/4.1)에 있습니다.
+
 ## 이 모드가 하는 일
 
 다른 모드(무기·부품·탄약)를 여러 개 쓰면 "모드 A 무기에 모드 B 스코프나 탄이 안 꽂히는" 문제가 생깁니다.
